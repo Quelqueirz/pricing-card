@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&display=swap');
+/* Importa a fonte Open Sans do Google Fonts */
+
+* {
+    margin: 0; /* Remove a margem padrão de todos os elementos */
+    padding: 0; /* Remove o espaçamento interno padrão de todos os elementos */
+    box-sizing: border-box; /* Inclui padding e borda no cálculo do tamanho total do elemento */
+    font-family: 'Open Sans', sans-serif; /* Define a fonte padrão */
+}
+
+body {
+    width: 100%; /* Ocupa toda a largura da tela */
+    height: 100vh; /* Ocupa toda a altura da janela de visualização */
+    background: #000000; /* Cor de fundo clara */
+    display: flex; /* Usa flexbox para alinhar o conteúdo */
+    justify-content: center; /* Centraliza horizontalmente */
+    align-items: center; /* Centraliza verticalmente */
+}
+
+.container {
+    width: 460px; /* Largura fixa do card */
+    padding: 40px; /* Espaçamento interno */
+    background: #ffffff; /* Fundo branco */
+    text-align: center; /* Centraliza o texto */
+    border-radius: 12px; /* Bordas arredondadas */
+    overflow: hidden; /* Esconde conteúdo que ultrapassar o container */
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.05); /* Sombra suave */
+    position: relative; /* Permite posicionamento absoluto de elementos filhos */
+}
+
+.container .title {
+    font-size: 2rem; /* Tamanho grande para o título */
+    color: #333; /* Cor escura */
+}
+
+.container .price {
+    color: #107C10; /* Cor vermelha para o preço */
+    font-weight: 700; /* Negrito */
+    font-size: 2.2rem; /* Tamanho maior */
+    margin: 15px 0; /* Espaçamento acima e abaixo */
+}
+
+.container span {
+    font-size: 1.2rem; /* Tamanho intermediário para spans */
+}
+
+.container .description {
+    color: #3b3b3b; /* Cor escura */
+    font-size: 1.1rem; /* Tamanho médio */
+    margin: 20px 0 20px; /* Espaçamento acima e abaixo */
+}
+
+.container .offer {
+    display: block; /* Ocupa uma linha inteira */
+    color: #555; /* Cor cinza */
+    font-size: 1rem; /* Tamanho padrão */
+    margin-top: 25px; /* Espaçamento acima */
+}
+
+.subscribe-button {
+    display: inline-block; /* Permite definir largura e altura */
+    padding: 15px 0; /* Espaçamento interno vertical */
+    background-color: #107C10; /* Fundo vermelho */
+    color: #fff; /* Texto branco */
+    text-decoration: none; /* Remove sublinhado */
+    border-radius: 30px; /* Bordas arredondadas */
+    font-size: 1.2rem; /* Tamanho do texto */
+    margin-top: 40px; /* Espaçamento acima */
+    width: 100%; /* Ocupa toda a largura do container */
+    font-weight: 500; /* Peso da fonte intermediário */
+    transition: 0.2s ease; /* Transição suave para efeitos */
+}
+
+.subscribe-button:hover {
+    background: #085d08; /* Muda a cor de fundo ao passar o mouse */
+}
+
+.ribbon-wrap {
+    width: 150px; /* Largura da área da faixa */
+    height: 150px; /* Altura da área da faixa */
+    position: absolute; /* Posiciona em relação ao container */
+    top: -10px; /* Move para cima */
+    left: -10px; /* Move para a esquerda */
+    pointer-events: none; /* Não permite interação do mouse */
+}
+
+.ribbon {
+    width: 230px; /* Largura da faixa */
+    font-size: 0.918rem; /* Tamanho do texto */
+    text-align: center; /* Centraliza o texto */
+    padding: 8px 0; /* Espaçamento interno vertical */
+    background: #107C10; /* Fundo vermelho */
+    color: #fff; /* Texto branco */
+    position: absolute; /* Posicionamento absoluto */
+    transform: rotate(-45deg); /* Rotaciona a faixa */
+    right: -17px; /* Move para a direita */
+    top: 29%; /* Move para baixo */
+}
